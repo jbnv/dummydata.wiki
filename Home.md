@@ -1,7 +1,10 @@
-The basic organization of the project:
+Directories:
 
-* [data.js](https://github.com/jbnv/dummydata/blob/master/data.js) - Core functions and objects for accessing the data and processing it.
-* A collection of language files, each of which defines a class function for a particular language.
-* [script.js](https://github.com/jbnv/dummydata/blob/master/script.js) - The code that creates the context menu in Chrome.
+* `core`: Files for the core functionality.
+* `background`: Code and files specific to the background page for the extension.
+* `options`: Code and files specific to the options page.
+* `languages`: Files for language-specific functionality.
+* `countries`: Files for country-specific functionality.
+* `lib`: Libraries from other sources.
 
 Word lists come from my [WordLists](https://github.com/jbnv/WordLists) project. The extension downloads data from WordLists each time it runs.
