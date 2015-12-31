@@ -1,4 +1,9 @@
-Keys for option/customization properties.
+The core code expects a function `_context(name)` that returns a function, with one parameter, that maps to a storage element for `name`. The function returned must do the following:
+
+* Return the value associated with the name.
+* If the parameter is given and not null, set the value of the storage element to the given value.
+
+## Keys
 
 `alphanum-case` Case of random alphanumeric strings. (Options: 'lower', 'upper', 'mixed' (not yet supported).)
 
